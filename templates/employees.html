@@ -1,0 +1,39 @@
+<h2>Danh sách nhân viên</h2>
+
+<form method="post">
+
+Tên nhân viên:
+
+<input name="name">
+
+<button type="submit">
+Thêm
+</button>
+
+</form>
+
+<br>
+
+<table border="1">
+
+<tr>
+<td>ID</td>
+<td>Tên</td>
+</tr>
+
+{% for e in data %}
+
+<tr>
+<td>{{e[0]}}</td>
+<td>{{e[1]}}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/">
+Quay lại
+</a>
